@@ -1,4 +1,4 @@
-# scnvim
+# scnvim :1st_place_medal: 
 
 ## Table of content
 
