@@ -40,6 +40,53 @@ require'luasnip'.snippets.supercollider = require'scnvim/utils'.get_snippets()
 EOF
 ```
 
+## Completion
+
+A lot of completion engines will pick up the tags that SCNvim generates when you have called the `:SCNvimTags` command to generate them.
+
+### Setting up nvim-cmp
+
+[nvim-cmp](https://github.com/hrsh7th/nvim-cmp) is a nice completion engine that integrates well with scnvim and is able to use both the tags generated as well as integrate the automatically generated scnvim snippets into the completion results.
+
+nvim-cmp itself does not contain any sources. You need to install them seperately.
+
+Install the tags and luasnip or ultisnip sources together with the nvim-cmp plugin itself. An example of doing so in vim-plug:
+```vim
+" Completion engine
+Plug 'hrsh7th/nvim-cmp'
+
+" Completion source for tags
+Plug 'quangnguyen30192/cmp-nvim-tags'
+
+" completion source for luasnip snippets
+Plug 'saadparwaiz1/cmp_luasnip'
+
+" completion source for ultisnips
+"Plug 'quangnguyen30192/cmp-nvim-ultisnips'
+```
+
+Now, in your nvim-cmp setup, add the tags and luasnip sources to the list of sources in the setup function like so:
+
+```
+lua << EOF
+
+local cmp = require'cmp'
+
+cmp.setup({
+snippet = {
+	expand = function(args)
+	require('luasnip').lsp_expand(args.body) -- For `luasnip` users.
+	-- vim.fn["UltiSnips#Anon"](args.body) -- For `ultisnips` users.
+	end,
+	},
+sources = {
+	{ name = 'tags' },
+	{ name = 'luasnip' }, -- For luasnip users.
+}
+)}
+EOF
+```
+
 
 ## Status line widgets
 
