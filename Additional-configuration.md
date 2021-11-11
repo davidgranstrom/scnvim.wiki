@@ -14,7 +14,7 @@ Call `:SCNvimTags` to generate the snippet definitions.
 
 You will also need a snippet engine like [UltiSnips](https://github.com/SirVer/ultisnips), [LuaSnip](https://github.com/L3MON4D3/LuaSnip) or [Snippets.nvim](https://github.com/norcalli/snippets.nvim) in order to use the snippets. 
 
-### Using Ultisnips 
+### Configuring Ultisnips 
 To let UltiSnips know about the snippets, put the following line in your init.vim:
 
 ```vim
@@ -22,7 +22,7 @@ let g:scnvim_snippet_format = "ultisnips"
 let g:UltiSnipsSnippetDirectories = ['UltiSnips', 'scnvim-data']
 ```
 
-### Using LuaSnip 
+### Configuring LuaSnip 
 
 To use LuaSnip as the snippet engine, first follow the LuaSnip guidelines for setting up the plugin.
 
