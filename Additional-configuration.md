@@ -12,11 +12,34 @@ If you write or install new classes you will need to run this command again to u
 
 Call `:SCNvimTags` to generate the snippet definitions.
 
-You will also need a snippet engine like [UltiSnips](https://github.com/SirVer/ultisnips) in order to use the snippets. To let UltiSnips know about the snippets, put the following line in your init.vim:
+You will also need a snippet engine like [UltiSnips](https://github.com/SirVer/ultisnips), [LuaSnip](https://github.com/L3MON4D3/LuaSnip) or [Snippets.nvim](https://github.com/norcalli/snippets.nvim) in order to use the snippets. 
+
+### Using Ultisnips 
+To let UltiSnips know about the snippets, put the following line in your init.vim:
 
 ```vim
+let g:scnvim_snippet_format = "ultisnips"
 let g:UltiSnipsSnippetDirectories = ['UltiSnips', 'scnvim-data']
 ```
+
+### Using LuaSnip 
+
+To use LuaSnip as the snippet engine, first follow the LuaSnip guidelines for setting up the plugin.
+
+Then to configure scnvim correctly to use luasnip as the snippet engine, add the following to your config file:
+
+```vim
+let g:scnvim_snippet_format = "luasnip"
+```
+
+And then add the scnvim snippets to the luasnip snippet dictionary in lua:
+
+```vim
+lua << EOF
+require'luasnip'.snippets.supercollider = require'scnvim/utils'.get_snippets()
+EOF
+```
+
 
 ## Status line widgets
 
