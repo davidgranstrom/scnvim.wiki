@@ -8,6 +8,8 @@ references using the built-in vim command `C-]` (jump to definition).
 
 If you write or install new classes you will need to run this command again to update the syntax/tags/snippets files.
 
+An alternative to this approach is to use [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) which comes with the [SuperCollider treesitter grammar](https://github.com/madskjeldgaard/tree-sitter-supercollider). This will enable intelligent syntax highlighting (and other things based on the treesitter code parser).
+
 ## Snippets
 
 Call `:SCNvimTags` to generate the snippet definitions.
