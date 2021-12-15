@@ -44,7 +44,19 @@ autocmd FileType supercollider nnoremap <silent><buffer> <F3> :call scnvim#sclan
 autocmd FileType supercollider nmap <Space> <Plug>(scnvim-send-block)
 ```
 
-### Jump to the source of a help file
+---
+
+### `after/ftplugin/supercollider.vim`
+
+First get the location of your config directory.
+
+```vim
+:echo stdpath('config')
+```
+
+In your shell, `cd` to that directory and create `after/ftplugin/supercollider.vim` then add settings using `setlocal`.
+
+## Jump to the source of a help file
 
 
 ```lua
@@ -77,14 +89,3 @@ nnoremap <F5> <cmd>lua require'path.to.file'()<cr>
 
 If you put the code snippet directly in your init.vim you will not be able to require it in the mapping as in the example above. You would need to put the (exported) function in global scope instead and simply call it.
 
----
-
-### `after/ftplugin/supercollider.vim`
-
-First get the location of your config directory.
-
-```vim
-:echo stdpath('config')
-```
-
-In your shell, `cd` to that directory and create `after/ftplugin/supercollider.vim` then add settings using `setlocal`.
