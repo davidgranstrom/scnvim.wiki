@@ -27,6 +27,18 @@ autocmd FileType supercollider setlocal tabstop=4 softtabstop=4 shiftwidth=4
 autocmd FileType scnvim setlocal wrap
 ```
 
+---
+
+### `after/ftplugin/supercollider.vim`
+
+First get the location of your config directory.
+
+```vim
+:echo stdpath('config')
+```
+
+In your shell, `cd` to that directory and create `after/ftplugin/supercollider.vim` then add settings using `setlocal`.
+
 ## Mappings
 
 **Map any piece of SuperCollider code to a key**
@@ -43,18 +55,6 @@ autocmd FileType supercollider nnoremap <silent><buffer> <F3> :call scnvim#sclan
 ```vim
 autocmd FileType supercollider nmap <Space> <Plug>(scnvim-send-block)
 ```
-
----
-
-### `after/ftplugin/supercollider.vim`
-
-First get the location of your config directory.
-
-```vim
-:echo stdpath('config')
-```
-
-In your shell, `cd` to that directory and create `after/ftplugin/supercollider.vim` then add settings using `setlocal`.
 
 ## Jump to the source of a help file
 
