@@ -1,5 +1,9 @@
 # Fuzzy searching SuperCollider stuff
 
+There's an entire [plugin dedicated to fuzzy searching SuperCollider using this plugin](https://github.com/madskjeldgaard/fzf-sc). 
+
+Read on if you want to do things yourself...
+
 ## Searching the Ctags
 If you install either [fzf.vim](https://github.com/junegunn/fzf.vim) or [skim.vim](https://github.com/lotabout/skim.vim), it is possible to use the CTags produced by SCNvim to do a fuzzy search on the class system by simply running `:Tags` or `:Tags!` (the latter is a full screen version of the former)
 
