@@ -38,7 +38,7 @@ And then add the scnvim snippets to the luasnip snippet dictionary in lua:
 
 ```vim
 lua << EOF
-require'luasnip'.snippets.supercollider = require'scnvim/utils'.get_snippets()
+require("luasnip").add_snippets("supercollider", require("scnvim/utils").get_snippets())
 EOF
 ```
 
