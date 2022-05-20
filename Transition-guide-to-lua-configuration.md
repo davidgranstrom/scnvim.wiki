@@ -24,7 +24,6 @@ This configuration sets up mappings, configures the eval "flash" color to be the
 ```lua
 lua << EOF
 local scnvim = require 'scnvim'
-
 scnvim.setup {
   mapping = {
     ['<M-e>'] = scnvim.map.send_line({'i', 'n'}),
