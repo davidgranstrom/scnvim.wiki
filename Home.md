@@ -1,6 +1,10 @@
-# scnvim :1st_place_medal: 
+# scnvim
 
 ## Table of content
+
+* [Transition guide to lua configuration](./Transition-guide-to-lua-configuration)
+
+The following pages might be out-of-date
 
 * [Additional configuration](./Additional-configuration)
 * [Tips and tricks](./Tips-and-tricks)
