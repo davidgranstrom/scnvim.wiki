@@ -15,7 +15,7 @@ EOF
 
 The `lua << EOF` line above is to tell `nvim` that we will evaluate a block of lua code inside a vim script file (`init.vim` in this case).
 
-See the [default configuration]() for all available options.
+See the [default configuration](https://github.com/davidgranstrom/scnvim/blob/topic/lua-config/lua/scnvim/config.lua) for all available options.
 
 ## Configuration example
 
