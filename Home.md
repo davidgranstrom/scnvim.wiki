@@ -3,6 +3,7 @@
 ## Table of content
 
 * [Transition guide to lua configuration](./Transition-guide-to-lua-configuration)
+* [Configuration](./Configuration)
 
 The following pages might be out-of-date
 
