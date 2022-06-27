@@ -7,7 +7,7 @@ Neovim frontend for SuperCollider.
 * [Transition guide to lua configuration](./Transition-guide-to-lua-configuration)
 * [Configuration](./Configuration)
 
-The following pages might be out-of-date
+**NOTE** The following pages might be out-of-date
 
 * [Additional configuration](./Additional-configuration)
 * [Tips and tricks](./Tips-and-tricks)
