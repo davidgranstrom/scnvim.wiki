@@ -1,5 +1,7 @@
 # scnvim
 
+Neovim frontend for SuperCollider.
+
 ## Table of content
 
 * [Transition guide to lua configuration](./Transition-guide-to-lua-configuration)
