@@ -24,18 +24,24 @@ This configuration sets up mappings, configures the eval "flash" color to be the
 ```lua
 lua << EOF
 local scnvim = require 'scnvim'
+local map = scnvim.map
+local map_expr = scnvim.map_expr
 scnvim.setup {
-  mapping = {
-    ['<M-e>'] = scnvim.map.send_line({'i', 'n'}),
+  keymaps = {
+    ['<M-e>'] = map('editor.send_line', {'i', 'n'}),
     ['<C-e>'] = {
-      scnvim.map.send_block({'i', 'n'}),
-      scnvim.map.send_selection('x'),
+      map('editor.send_block', {'i', 'n'}),
+      map('editor.send_selection', 'x'),
     },
-    ['<CR>'] = scnvim.map.postwin_toggle('n'),
-    ['<M-CR>'] = scnvim.map.postwin_toggle('i'),
-    ['<M-L>'] = scnvim.map.postwin_clear({'n', 'i'}),
-    ['<C-k>'] = scnvim.map.show_signature({'n', 'i'}),
-    ['<F12>'] = scnvim.map.hard_stop({'n', 'x', 'i'}),
+    ['<CR>'] = map('postwin.toggle'),
+    ['<M-CR>'] = map('postwin.toggle', 'i'),
+    ['<M-L>'] = map('postwin.clear', {'n', 'i'}),
+    ['<C-k>'] = map('signature.show', {'n', 'i'}),
+    ['<F12>'] = map('sclang.hard_stop', {'n', 'x', 'i'}),
+    ['<leader>st'] = map(scnvim.start),
+    ['<leader>sk'] = map(scnvim.recompile),
+    ['<F1>'] = map_expr('s.boot'),
+    ['<F2>'] = map_expr('s.meter'),
   },
   editor = {
     highlight = {
