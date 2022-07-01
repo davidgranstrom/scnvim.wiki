@@ -9,17 +9,18 @@ If you don't specify any values in the call to setup the values below will be us
 
 ```lua
 local scnvim = require 'scnvim'
-scnvim.setup {
+{
   ensure_installed = true,
   sclang = {
     cmd = nil,
     args = {},
   },
-  mapping = {},
+  keymaps = {},
   documentation = {
     cmd = nil,
     horizontal = true,
     direction = 'top',
+    keymaps = true,
   },
   postwin = {
     highlight = true,
@@ -29,6 +30,7 @@ scnvim.setup {
     direction = 'right',
     size = nil,
     fixed_size = nil,
+    keymaps = nil,
     float = {
       enabled = false,
       row = 0,
@@ -58,8 +60,6 @@ scnvim.setup {
         duration = 375,
       },
     },
-  },
-  completion = {
     signature = {
       float = true,
       auto = true,
