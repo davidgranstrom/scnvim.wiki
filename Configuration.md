@@ -9,7 +9,7 @@ If you don't specify any values in the call to setup the values below will be us
 
 ```lua
 local scnvim = require 'scnvim'
-{
+scnvim.setup {
   ensure_installed = true,
   sclang = {
     cmd = nil,
